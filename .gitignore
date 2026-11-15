@@ -15,3 +15,5 @@ Thumbs.db
 # editor directories
 .vscode/
 .idea/
+
+dist/

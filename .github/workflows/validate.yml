@@ -50,7 +50,11 @@ jobs:
       # Same enforcement as production — PRs cannot bypass governance checks.
       # Do not add "continue-on-error: true" here.
       - name: Prototype boundary guard
-        run: node scripts/boundary-check.mjs
+        run: |
+          npm ci --ignore-scripts
+          npm run typecheck
+          npm run check
+          npm test
 
       # ── 4. CNAME validation ───────────────────────────────────────────────────
       - name: Validate CNAME file

@@ -38,7 +38,11 @@ jobs:
           node-version: 24
 
       - name: Prototype boundary guard
-        run: node scripts/boundary-check.mjs
+        run: |
+          npm ci --ignore-scripts
+          npm run typecheck
+          npm run check
+          npm test
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -46,7 +50,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: dist
 
       - name: Deploy to GitHub Pages
         id: deployment

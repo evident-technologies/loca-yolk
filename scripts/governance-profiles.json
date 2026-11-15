@@ -1,8 +1,8 @@
 {
   "prototype-static": {
-    "_description": "Standard Evident prototype — static HTML, no backend surfaces, no data collection",
+    "_description": "Standard Evident prototype \u2014 static HTML, no backend surfaces, no data collection",
     "_version": "1.0.0",
-    "_source": "Adapted from Evident Technologies satellites monorepo — 2026-05-14",
+    "_source": "Adapted from Evident Technologies satellites monorepo \u2014 2026-05-14",
     "requiredMarkers": [
       "Demo Interface",
       "concept-demo-only",
@@ -66,7 +66,6 @@
       "https://fonts.googleapis.com;",
       "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap",
       "https://fonts.gstatic.com",
-      "https://isolano7.github.io/loca-yolk/",
       "https://locayolk.evidtech.com/"
     ],
     "expectedCname": "locayolk.evidtech.com",
