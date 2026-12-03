@@ -28,8 +28,8 @@ Please include:
 
 This repository deploys to GitHub Pages via GitHub Actions. Access is managed by:
 
-- **Repository owner:** Ivan Solano (@ISolano7)
-- **Infrastructure manager:** Devon Tyler Barber, Evident Technologies LLC (@xTx396)
+- **Repository owner:** Evident Technologies LLC / Founder
+- **Infrastructure manager:** Devon Tyler Barber, Evident Technologies LLC (active operator: @devontyler; @xTx396 is legacy attribution)
 
 ---
 

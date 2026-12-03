@@ -2,12 +2,19 @@
   "name": "loca-yolk",
   "version": "1.0.0",
   "private": true,
-  "description": "Loca Yolk — family-run breakfast and lunch grill preview",
+  "description": "Independent hospitality design study; not a commissioned or endorsed business website",
   "scripts": {
-    "check": "node scripts/boundary-check.mjs",
-    "preview": "npx serve ."
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run build && node scripts/boundary-check.mjs && node scripts/artifact-check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "python3 -m http.server 4188 --bind 127.0.0.1 --directory dist"
   },
   "engines": {
     "node": ">=20"
+  },
+  "type": "module",
+  "devDependencies": {
+    "typescript": "5.9.3"
   }
 }

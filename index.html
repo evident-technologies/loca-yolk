@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>
-  Loca Yolk — Family-run breakfast & lunch grill
+  Loca Yolk — Independent hospitality design study
 </title>
 
 <meta
   name="description"
-  content="Loca Yolk is a family-run breakfast and lunch grill serving fresh, simple food made with care."
+  content="Independent hospitality design study by Evident. Uncommissioned and not endorsed; illustrative content only."
 />
 
 <meta
@@ -29,12 +29,12 @@
 
 <meta
   property="og:title"
-  content="Loca Yolk — Family-run breakfast & lunch grill"
+  content="Loca Yolk — Independent hospitality design study"
 />
 
 <meta
   property="og:description"
-  content="A family-run local grill serving breakfast, lunch, and Mexican favorites made with care."
+  content="Independent design study. No ordering, reservations or live business services."
 />
 
 <meta
@@ -44,7 +44,7 @@
 
 <meta
   property="og:url"
-  content="https://isolano7.github.io/loca-yolk/"
+  content="https://locayolk.evidtech.com/"
 />
 
 <meta
@@ -66,10 +66,10 @@
   http-equiv="Content-Security-Policy"
   content="
     default-src 'self';
-    script-src 'self' 'unsafe-inline';
-    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+    script-src 'self';
+    style-src 'self' 'unsafe-inline';
     img-src 'self' data:;
-    font-src 'self' https://fonts.gstatic.com data:;
+    font-src 'self' data:;
     connect-src 'none';
     frame-src 'none';
     object-src 'none';
@@ -79,11 +79,10 @@
 />
 
 <!-- et:institutional-operational-lineage -->
-  <link rel="canonical" href="https://isolano7.github.io/loca-yolk/" />
-  </head>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&display=swap" />
+  <link rel="canonical" href="https://locayolk.evidtech.com/" />
+
+
+
 
     <style>
       /* ── LAYER ARCHITECTURE ────────────────────────────────────── */
@@ -220,22 +219,15 @@
         *,
         *::before,
         *::after {
-          animation-duration: 0.01ms !important;
-          transition-duration: 0.01ms !important;
+          animation: none !important;
+          transition: none !important;
         }
       }
 
       @layer components {
 
         /* ═══ ENTRANCE ANIMATION ═══════════════════════════════════ */
-        .reveal {
-          opacity: 0;
-          transform: translateY(24px);
-          transition:
-            opacity 700ms var(--ease-out),
-            transform 700ms var(--ease-out);
-          will-change: opacity, transform;
-        }
+        .reveal { opacity: 1; transform: none; }
 
         .reveal.visible {
           opacity: 1;
@@ -244,12 +236,7 @@
 
         /* Prefer reduced motion: disable entrance animations */
         @media (prefers-reduced-motion: reduce) {
-          .reveal {
-            opacity: 1;
-            transform: none;
-            transition: none;
-            will-change: auto;
-          }
+          .reveal { opacity: 1; transform: none; }
         }
 
         /* ═══ TICKER ═════════════════════════════════════════════════ */
@@ -271,9 +258,9 @@
         .ticker-marquee {
           display: flex;
           width: max-content;
-          animation: ticker-scroll 120s linear infinite;
+          animation: none;
           /* will-change already promotes to a compositing layer; translateZ is redundant */
-          will-change: transform;
+          will-change: auto;
         }
 
         /* Pause the banner so users can read it on pointer devices */
@@ -404,7 +391,10 @@
 
         @media (max-width: 640px) {
           .nav-links {
-            display: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            font-size: 0.85rem;
           }
         }
 
@@ -430,10 +420,10 @@
             radial-gradient(circle at 80% 25%, rgba(199, 91, 43, 0.12), transparent 48%),
             radial-gradient(circle at 50% 100%, rgba(26, 26, 26, 0.55), transparent 60%),
             linear-gradient(165deg, #261d16 0%, #3d2a20 40%, #4f3226 100%);
-          transform: scale(1.06) translateY(var(--parallax-y, 0px));
-          transition: transform 10s var(--ease-out);
+          transform: none;
+          transition: none;
           z-index: -3;
-          will-change: transform;
+          will-change: auto;
         }
 
         .hero-photo.loaded {
@@ -474,7 +464,7 @@
           right: -8%;
           width: 52vw;
           min-width: 320px;
-          animation: geo-spin 90s linear infinite;
+          animation: none;
         }
 
         .geo-2 {
@@ -482,7 +472,7 @@
           left: -10%;
           width: 40vw;
           min-width: 260px;
-          animation: geo-spin 130s linear infinite reverse;
+          animation: none;
         }
 
         @keyframes geo-spin {
@@ -619,7 +609,7 @@
           border-right: 2px solid rgba(255, 255, 255, 0.35);
           border-bottom: 2px solid rgba(255, 255, 255, 0.35);
           transform: rotate(45deg);
-          animation: chevron-pulse 2.2s ease-in-out infinite;
+          animation: none;
         }
 
         @keyframes chevron-pulse {
@@ -634,13 +624,7 @@
         }
 
         /* ═══ REVEAL ANIMATION ═══════════════════════════════════════ */
-        .reveal {
-          opacity: 0;
-          transform: translateY(28px);
-          transition:
-            opacity 700ms var(--ease-out),
-            transform 700ms var(--ease-out);
-        }
+        .reveal { opacity: 1; transform: none; }
 
         .reveal.visible {
           opacity: 1;
@@ -777,7 +761,7 @@
           z-index: -1;
           /* Prevents the blur/animation from causing layout recalcs in ancestors */
           contain: layout;
-          animation: mesh-drift 25s ease-in-out infinite alternate;
+          animation: none;
         }
 
         @keyframes mesh-drift {
@@ -927,7 +911,7 @@
           right: -8%;
           width: 45vw;
           min-width: 280px;
-          animation: geo-spin 100s linear infinite;
+          animation: none;
         }
 
         .weekly-geo-2 {
@@ -935,7 +919,7 @@
           left: -6%;
           width: 35vw;
           min-width: 220px;
-          animation: geo-spin 150s linear infinite reverse;
+          animation: none;
         }
 
         .weekly-inner {
@@ -1340,7 +1324,7 @@
           height: 6px;
           border-radius: 50%;
           background: linear-gradient(135deg, var(--et-sapphire), var(--et-emerald));
-          animation: dot-pulse 2.5s ease-in-out infinite;
+          animation: none;
         }
 
         @keyframes dot-pulse {
@@ -1460,7 +1444,13 @@
         }
       }
 
-    </style>
+
+/* Navigation remains available without scripting. */
+@media (max-width: 640px) {
+  #main-nav { flex-wrap: wrap; gap: .6rem; }
+  .nav-links { width: 100%; justify-content: center; }
+}
+</style>
   </head>
 
   <body>
@@ -1578,11 +1568,11 @@
         <h1 id="hero-h1">LOCA YOLK</h1>
 
         <p class="hero-tagline">
-          Family-run grill. Fresh breakfast, lunch, and Mexican favorites made with care.
+          A hospitality design study with warmth, character and a clear path to the menu.
         </p>
 
         <p class="hero-subcopy">
-          Loca Yolk is a small local grill built around generous plates, fresh prep, and the kind of cooking people come back for.
+          Independent and uncommissioned. Illustrative dishes and business details demonstrate the design, not verified services.
         </p>
 
         <div class="cta-row">
@@ -1590,12 +1580,12 @@
             View menu preview
           </a>
           <a href="#hours" class="btn btn-secondary" aria-describedby="demo-interface-note">
-            Opening details coming soon
+            Explore the design
           </a>
         </div>
 
         <p class="cta-context-note" id="demo-interface-note">
-          Demo Interface · Concept Navigation Only
+          Demo Interface · Not commissioned or endorsed
         </p>
       </div>
 
@@ -1610,26 +1600,24 @@
   <div class="reveal">
     <span class="eyebrow">From the kitchen</span>
 
- 
+
 <h2 id="ly-about-title" class="about-heading">
   FRESH PREP.<br />
   <span class="accent">MADE WITH CARE.</span>
 </h2>
- 
+
 
   </div>
 
   <div class="reveal" style="transition-delay: 120ms">
     <div class="about-body">
       <p>
-        Behind Loca Yolk is a family that knows the kitchen by feel: hot grill,
-        fresh ingredients, steady hands, and food made to feed people well.
+        This concept explores a welcoming neighborhood grill: readable menus, warm colors and straightforward navigation.
       </p>
 
- 
+
   <p>
-    This preview site introduces the concept while the final menu, hours, and
-    ordering details are confirmed by the owners.
+    All business details are illustrative. No owner approval, opening date or ongoing engagement is implied.
   </p>
 </div>
 
@@ -1654,7 +1642,7 @@
     <div class="stat-label">Family-run</div>
   </div>
 </div>
- 
+
 
   </div>
 </section>
@@ -1666,7 +1654,7 @@
       <div class="reveal">
         <span class="eyebrow eyebrow-light">— Menu preview —</span>
         <h2 class="menu-heading" id="menu-h2">FROM THE GRILL</h2>
-        <p class="menu-sub">A preview of what the kitchen is building. Final dishes and prices to come.</p>
+        <p class="menu-sub">Illustrative dishes show how a clear, readable menu could work.</p>
       </div>
 
       <div class="menu-grid">
@@ -1762,7 +1750,7 @@
         <div class="reveal">
           <span class="eyebrow eyebrow-muted">— Limited Time —</span>
           <h2 class="weekly-heading" id="weekly-h2">WEEKLY ROTATION</h2>
-          <p class="weekly-sub">A preview rotation while the kitchen finalizes the schedule.</p>
+          <p class="weekly-sub">An illustrative weekly menu layout; not a published business schedule.</p>
         </div>
 
         <div class="days">
@@ -1781,7 +1769,7 @@
       <div class="reveal">
         <span class="eyebrow">Visit Us (Preview)</span>
         <h2 id="hours-h2" class="hours-heading">HOURS &amp;<br />LOCATION</h2>
-        <p class="hours-note">Hours will be posted once confirmed by the owners.</p>
+        <p class="hours-note">Illustrative layout only. Hours and location are not verified.</p>
       </div>
 
       <div class="reveal" style="transition-delay: 150ms">
@@ -1792,7 +1780,7 @@
             Exact address coming soon.
           </p>
           <p class="location-card-note">
-            Follow <strong class="location-card-handle">@locayolk</strong> for updates as details are confirmed.
+            Illustrative location section. No live business-contact service.
           </p>
           <div class="location-badge">Details coming soon</div>
         </div>
@@ -1803,7 +1791,7 @@
     <!-- ── ONLINE ORDER BANNER ────────────────────────────────────── -->
     <div class="order-banner" role="complementary" aria-label="Ordering concept notice">
       🌐 &nbsp; Ordering preview only · no live transactions &nbsp;•&nbsp;
-      Follow @locayolk for updates &nbsp; 🌐
+      Independent design study &nbsp; 🌐
     </div>
 
     <!-- ── FOOTER ─────────────────────────────────────────────────── -->
@@ -1820,15 +1808,15 @@
         Fresh food made with care.
       </p>
 
-      <p class="footer-social">@locayolk</p>
+
 
       <p class="footer-copy">
         © 2026 Loca Yolk preview site.
       </p>
 
       <p class="footer-prototype-notice">
-        Loca Yolk is a family-run local grill.<br />
-        This website may be a preview while final menu, hours, ordering, and contact details are confirmed by the owners.<br />
+        Independent hospitality design study.<br />
+        Uncommissioned and not endorsed. Menu, hours, ordering and contact details are illustrative.<br />
         Demo experience — not production ordering infrastructure.
       </p>
 
@@ -1857,7 +1845,7 @@
       <div class="prototype-badge-dot" aria-hidden="true"></div>
       <div class="prototype-badge-text">
         <strong>Evident Technologies LLC</strong>
-        Demo prototype only · 2026
+        Demo prototype only · Not commissioned or endorsed
       </div>
     </aside>
 

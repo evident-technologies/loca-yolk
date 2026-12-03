@@ -1,7 +1,7 @@
 # Prototype Boundary Policy
 
 **Managed by:** Evident Technologies LLC
-**Applies to:** ISolano7/loca-yolk
+**Applies to:** evident-technologies/loca-yolk
 **Profile in effect:** `prototype-static`
 **Policy version:** 1.0.0
 **Effective date:** 2026-05-14
@@ -72,11 +72,10 @@ This produces a pass/fail report. A non-zero exit code blocks deployment.
 
 Policy changes require a pull request with:
 
-- Review approval from `@ISolano7` (repository owner)
-- Review approval from `@DevonTyler` (Evident Technologies, infrastructure manager)
+- Explicit founder review approval through Evident Technologies LLC
 - Updated `scripts/governance-profiles.json` matching the policy change
 
-No unilateral policy changes by either party.
+No policy change is effective merely because it appears in an unmerged candidate.
 
 ---
 

@@ -56,22 +56,26 @@ The design explores warm restaurant presentation, readable typography, simple na
 
 ## Local Development
 
-Clone the repository:
+Use Node 20+ and the pinned TypeScript toolchain:
 
 ```bash
-git clone https://github.com/evident-technologies/loca-yolk.git
-cd loca-yolk
+npm ci --ignore-scripts
+npm run typecheck
+npm run check
+npm test
+npm run preview
 ```
 
-Serve the project locally using Python:
+Preview is loopback-only at http://127.0.0.1:4188. Serve **dist only**;
+source, governance, tests and reports are not website artifacts.
+The five-file artifact inventory is enforced before deployment. The existing
+PR status remains `deploy`; merging main still triggers GitHub Pages deployment.
+This feature candidate has not been committed, published or approved for release.
 
-```bash
-python3 -m http.server 8080
-```
-
-Open http://localhost:8080.
-
-Alternatively, use a compatible Node.js static server.
+The local receipt at `reports/build-receipt.json` binds source and output bytes.
+It is an integrity record, not rights approval. EDL admission is not yet bound
+into this build; `edl: NOT_BOUND` is deliberate and must not be represented as
+solver verification, authorization or release acceptance.
 
 ## Design Study
 
@@ -94,15 +98,25 @@ Any existing public preview is a demonstration only and must not be represented 
 
 Future deployment under Evident Forge requires a separate review of content rights, repository configuration, public-facing disclaimers, and approved publication scope.
 
-## Intellectual Property and Licensing
+## Ownership and reuse
 
-Business names, trademarks, logos, photographs, and other third-party materials remain subject to their respective owners' rights.
+**Owner: Evident Technologies LLC / Founder.**
 
-Original source code and design work remain subject to their applicable authorship, contractual obligations, and licenses.
+On November 13, 2026, the founder declared ownership of all project source and
+design and expressly authorized reuse within Evident's commercial template
+foundation. This README records that declaration and authorization.
 
-No license to third-party branding or assets is granted by this repository.
+This is proprietary Evident work. Public repository visibility does not grant
+a general license to others. Customer ownership, licensing, management and
+source handoff are governed by each separately approved agreement.
 
-Unless a separate license expressly provides otherwise, public availability of the repository does not grant permission to reuse its code or creative assets.
+The project remains an independent, uncommissioned design study. Ownership of
+the source does not imply a customer testimonial, endorsement or an active
+client engagement. Each published variant still needs its own approved content,
+identity, asset inventory and release decision.
+
+Earlier contrary relationship guidance is superseded in the current files.
+Existing Git history and recovery checkpoints remain intact.
 
 ## Maintenance
 

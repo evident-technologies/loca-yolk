@@ -17,7 +17,7 @@
  *
  * This is the standalone version of the Evident prototype boundary guard,
  * adapted from the Evident Technologies satellites monorepo for use in
- * client-owned, single-repository deployments.
+ * Evident-owned, single-repository deployments.
  *
  * Source: github.com/Evident-Technologies/satellites
  * Path:   scripts/prototype-boundary-check.mjs
@@ -243,11 +243,11 @@ if (fs.existsSync(deployWorkflowPath)) {
 
   // Guard against monorepo path drift — artifact must be served from repo root
   check(
-    !/path:\s+apps\//.test(deployWorkflow),
-    "Deploy workflow uses repository-root artifact path (no monorepo path drift)",
+    /path:\s+dist\s*(?:\n|$)/.test(deployWorkflow),
+    "Deploy workflow uploads only dist",
     [
       "Deploy workflow artifact path contains 'apps/' — this is a monorepo path.",
-      "  Update the upload-pages-artifact 'path:' value to '.' (repository root).",
+      "  Use the allowlisted dist artifact.",
     ].join("\n"),
   );
 
