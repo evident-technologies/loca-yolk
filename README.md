@@ -1,3 +1,9 @@
+<!-- README-STUDIO:BEGIN -->
+
+<p><a href="#project-status">Study status</a> · <a href="#publication-restrictions">Publication restrictions</a> · <a href=".github/governance/PROTOTYPE_BOUNDARY_POLICY.md">Prototype boundary policy</a></p>
+
+<!-- README-STUDIO:END -->
+
 # Loca Yolk — Independent Website Concept
 
 **Project status:** Uncommissioned design demonstration  
